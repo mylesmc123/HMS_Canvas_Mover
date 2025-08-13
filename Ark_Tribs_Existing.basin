@@ -1,0 +1,7627 @@
+Basin: Ark Tribs Existing
+     Description: Existing Conditions for the Arkansas Tributaries
+     Last Modified Date: 21 August 2006
+     Last Modified Time: 09:43:45
+     Version: 4.12
+     Filepath Separator: \
+     Unit System: English
+     Missing Flow To Zero: No
+     Enable Flow Ratio: No
+     Compute Local Flow At Junctions: No
+     Unregulated Output Required: No
+
+     Enable Sediment Routing: No
+End:
+
+Subbasin: E-09-04
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.72720591660353
+     Longitude Degrees: -97.0792450384617
+     Canvas X: -95491.90625891418
+     Canvas Y: 1520734.0642993324
+     Label X: -15.0
+     Label Y: 27.0
+     Area: 0.0275
+     Downstream: JE09-04
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 81.4
+
+     Transform: SCS
+     Lag: 7
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE09-04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2238527.628
+     Canvas Y: 629652.171
+     Label X: -65.0
+     Label Y: -10.0
+     Downstream: RE09-03
+End:
+
+Reach: RE09-03
+     Description: 409' of Open Channel @ 3fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2238826.959
+     Canvas Y: 629287.985
+     From Canvas X: 2238527.628
+     From Canvas Y: 629652.171
+     Label X: -45.0
+     Label Y: -17.0
+     Downstream: JE09-03
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 2.3
+     Channel Loss: None
+End:
+
+Subbasin: E-09-03
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.72615637127198
+     Longitude Degrees: -97.07804178214504
+     Canvas X: -95386.78021116063
+     Canvas Y: 1520615.2785755887
+     Label X: -15.0
+     Label Y: 22.0
+     Area: 0.0077
+     Downstream: JE09-03
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 71.0
+
+     Transform: SCS
+     Lag: 5
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE09-03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2238826.959
+     Canvas Y: 629287.985
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RE09-01
+End:
+
+Reach: RE09-01
+     Description: 567' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2238896.803
+     Canvas Y: 628569.591
+     From Canvas X: 2238826.959
+     From Canvas Y: 629287.985
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JE09-01
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 2.4
+     Channel Loss: None
+End:
+
+Subbasin: E-09-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.724143333138194
+     Longitude Degrees: -97.07912211760521
+     Canvas X: -95484.92667951666
+     Canvas Y: 1520390.849279524
+     Label X: -21.0
+     Label Y: 26.0
+     Area: 0.0750
+     Downstream: JE09-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 83.4
+
+     Transform: SCS
+     Lag: 15
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE09-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2238896.803
+     Canvas Y: 628569.591
+     Label X: -55.0
+     Label Y: -23.0
+     Downstream: RE09W
+End:
+
+Reach: RE09W
+     Description: 1038' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239849.674
+     Canvas Y: 628569.591
+     From Canvas X: 2238896.803
+     From Canvas Y: 628569.591
+     Label X: -24.0
+     Label Y: 10.0
+     Downstream: JE09-02A
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 4.3
+     Channel Loss: None
+End:
+
+Subbasin: E-09-02
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.72759517366688
+     Longitude Degrees: -97.07519146610963
+     Canvas X: -95132.76699592803
+     Canvas Y: 1520773.6061759794
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0894
+     Downstream: JE09-02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 73.3
+
+     Transform: SCS
+     Lag: 14
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE09-02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239834.707
+     Canvas Y: 628958.721
+     Label X: -58.0
+     Label Y: 5.0
+     Downstream: RE09N
+End:
+
+Reach: RE09N
+     Description: 260' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239849.674
+     Canvas Y: 628569.591
+     From Canvas X: 2239834.707
+     From Canvas Y: 628958.721
+     Label X: -52.0
+     Label Y: -3.0
+     Downstream: JE09-02A
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 1.1
+     Channel Loss: None
+End:
+
+Junction: JE09-02A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239849.674
+     Canvas Y: 628569.591
+     Label X: -60.0
+     Label Y: -19.0
+     Downstream: RE09S
+End:
+
+Reach: RE09S
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239869.629
+     Canvas Y: 628255.293
+     From Canvas X: 2239849.674
+     From Canvas Y: 628569.591
+     Label X: -49.0
+     Label Y: -9.0
+     Downstream: JE10A
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 1
+     Storage Outflow Table Name: RE09S(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: E-10-03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240951.809
+     Canvas Y: 630563.914
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0641
+     Downstream: JE10-03
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 79.6
+
+     Transform: SCS
+     Lag: 8
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE10-03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240917.288
+     Canvas Y: 630011.368
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RE10-02
+End:
+
+Reach: RE10-02
+     Description: 614' of Open Channel @ 3fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240602.99
+     Canvas Y: 629557.383
+     From Canvas X: 2240917.288
+     From Canvas Y: 630011.368
+     Label X: -41.0
+     Label Y: 15.0
+     Downstream: JE10-02
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RE10-02(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: E-10-02
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.72631753208192
+     Longitude Degrees: -97.07058038107722
+     Canvas X: -94726.40870345508
+     Canvas Y: 1520625.8696807981
+     Label X: -22.0
+     Label Y: -29.0
+     Area: 0.0101
+     Downstream: JE10-02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 79.5
+
+     Transform: SCS
+     Lag: 4
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE10-02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240602.99
+     Canvas Y: 629557.383
+     Label X: 19.0
+     Label Y: -11.0
+     Downstream: RE10-01
+End:
+
+Reach: RE10-01
+     Description: 924' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240223.838
+     Canvas Y: 628908.832
+     From Canvas X: 2240602.99
+     From Canvas Y: 629557.383
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JE10-01
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 3.9
+     Channel Loss: None
+End:
+
+Subbasin: E-10-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.726326615794086
+     Longitude Degrees: -97.07182946853654
+     Canvas X: -94836.91357632632
+     Canvas Y: 1520628.1331943984
+     Label X: 5.0
+     Label Y: 19.0
+     Area: 0.0634
+     Downstream: JE10-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 78.7
+
+     Transform: SCS
+     Lag: 10
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE10-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240223.838
+     Canvas Y: 628908.832
+     Label X: 19.0
+     Label Y: -9.0
+     Downstream: RE10
+End:
+
+Reach: RE10
+     Description: 714' of Open Channel @ 3fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239974.395
+     Canvas Y: 628409.947
+     From Canvas X: 2240223.838
+     From Canvas Y: 628908.832
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JE10
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 1
+     Storage Outflow Table Name: RE10(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: E-10
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.723263758946814
+     Longitude Degrees: -97.07321697544963
+     Canvas X: -94963.55182060691
+     Canvas Y: 1520286.396368006
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0058
+     Downstream: JE10
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 71.6
+
+     Transform: SCS
+     Lag: 6
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE10
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239974.395
+     Canvas Y: 628409.947
+     Label X: 17.0
+     Label Y: -5.0
+     Downstream: JE10A
+End:
+
+Junction: JE10A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239869.629
+     Canvas Y: 628255.293
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RE09
+End:
+
+Reach: RE09
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240188.258
+     Canvas Y: 627155.762
+     From Canvas X: 2239869.629
+     From Canvas Y: 628255.293
+     Label X: 15.0
+     Label Y: 0.0
+     Downstream: JE09
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 9
+     Storage Outflow Table Name: RE09(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: E-09
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.72177085356232
+     Longitude Degrees: -97.07505042881516
+     Canvas X: -95127.66995104832
+     Canvas Y: 1520120.9848096375
+     Label X: -11.0
+     Label Y: 21.0
+     Area: 0.0929
+     Downstream: JE09
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 76.1
+
+     Transform: SCS
+     Lag: 8
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE09
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240188.258
+     Canvas Y: 627155.762
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JE09A
+End:
+
+Subbasin: E-08-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.72030202890044
+     Longitude Degrees: -97.07045077663602
+     Canvas X: -94722.53269771476
+     Canvas Y: 1519951.8428654284
+     Label X: -11.0
+     Label Y: 24.0
+     Area: 0.0147
+     Downstream: RE08E
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 72.5
+
+     Transform: SCS
+     Lag: 3
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Reach: RE08E
+     Description: 761' of Storm Sewer @ 4 fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240194.117
+     Canvas Y: 627059.094
+     From Canvas X: 2240794.628
+     From Canvas Y: 627290.511
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JE09A
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 3.2
+     Channel Loss: None
+End:
+
+Junction: JE09A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240194.117
+     Canvas Y: 627059.094
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RE08
+End:
+
+Reach: RE08
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240261.491
+     Canvas Y: 626230.095
+     From Canvas X: 2240194.117
+     From Canvas Y: 627059.094
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JE08
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 5
+     Storage Outflow Table Name: RE08(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: E-08
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71916423007093
+     Longitude Degrees: -97.07265230927084
+     Canvas X: -94918.77335386867
+     Canvas Y: 1519826.5757819447
+     Label X: -19.0
+     Label Y: 19.0
+     Area: 0.0602
+     Downstream: JE08
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 72.3
+
+     Transform: SCS
+     Lag: 11
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE08
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240261.491
+     Canvas Y: 626230.095
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RE07N
+End:
+
+Reach: RE07N
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240258.76
+     Canvas Y: 626055.21
+     From Canvas X: 2240261.491
+     From Canvas Y: 626230.095
+     Label X: 12.0
+     Label Y: -3.0
+     Downstream: JE08A
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 1
+     Storage Outflow Table Name: RE07N(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: E-07-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71779123723967
+     Longitude Degrees: -97.07760075332834
+     Canvas X: -95358.3856643456
+     Canvas Y: 1519677.7181718205
+     Label X: -19.0
+     Label Y: 21.0
+     Area: 0.0808
+     Downstream: J07-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 77.1
+
+     Transform: SCS
+     Lag: 11
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: J07-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239829.718
+     Canvas Y: 626149.998
+     Label X: -20.0
+     Label Y: 28.0
+     Downstream: RE07W
+End:
+
+Reach: RE07W
+     Description: 441' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240258.76
+     Canvas Y: 626055.21
+     From Canvas X: 2239829.718
+     From Canvas Y: 626149.998
+     Label X: -27.0
+     Label Y: -18.0
+     Downstream: JE08A
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 1.8
+     Channel Loss: None
+End:
+
+Junction: JE08A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240258.76
+     Canvas Y: 626055.21
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RE07S
+End:
+
+Reach: RE07S
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240232.198
+     Canvas Y: 625421.602
+     From Canvas X: 2240258.76
+     From Canvas Y: 626055.21
+     Label X: 14.0
+     Label Y: 3.0
+     Downstream: JE07
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RE07S(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: E-07
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71591318819117
+     Longitude Degrees: -97.07403067633777
+     Canvas X: -95044.85589206684
+     Canvas Y: 1519463.7507334864
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0247
+     Downstream: JE07
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 69.3
+
+     Transform: SCS
+     Lag: 7
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE07
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240232.198
+     Canvas Y: 625421.602
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JE06
+End:
+
+Subbasin: E-06
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71552116312767
+     Longitude Degrees: -97.07288823501344
+     Canvas X: -94944.25711891617
+     Canvas Y: 1519418.691627215
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0850
+     Downstream: JE06
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 73.0
+
+     Transform: SCS
+     Lag: 8
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE06
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240308.36
+     Canvas Y: 625260.489
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RE05
+End:
+
+Reach: RE05
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240662.809
+     Canvas Y: 624299.67
+     From Canvas X: 2240308.36
+     From Canvas Y: 625260.489
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JE05
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 7
+     Storage Outflow Table Name: RE05(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: E-05
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71286460628184
+     Longitude Degrees: -97.07205898730489
+     Canvas X: -94874.23423721317
+     Canvas Y: 1519120.2593555404
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0191
+     Downstream: JE05
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 66.5
+
+     Transform: SCS
+     Lag: 4
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE05
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240662.809
+     Canvas Y: 624299.67
+     Label X: 9.0
+     Label Y: 14.0
+     Downstream: JE05A
+End:
+
+Subbasin: G-09-02
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.72167120418507
+     Longitude Degrees: -97.08126470125343
+     Canvas X: -95677.65383238951
+     Canvas Y: 1520116.059824109
+     Label X: -12.0
+     Label Y: 24.0
+     Area: 0.0209
+     Downstream: JG09-02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 86.1
+
+     Transform: SCS
+     Lag: 10
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG09-02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237528.852
+     Canvas Y: 627664.803
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RG09-01
+End:
+
+Reach: RG09-01
+     Description: 1161' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237488.74
+     Canvas Y: 626501.564
+     From Canvas X: 2237528.852
+     From Canvas Y: 627664.803
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JG09-01
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 4.8
+     Channel Loss: None
+End:
+
+Subbasin: G-09-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71909421061206
+     Longitude Degrees: -97.08160179394721
+     Canvas X: -95710.76659906145
+     Canvas Y: 1519827.7077126545
+     Label X: -28.0
+     Label Y: 22.0
+     Area: 0.0434
+     Downstream: JG09-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 78.8
+
+     Transform: SCS
+     Lag: 9
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG09-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237488.74
+     Canvas Y: 626501.564
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RG09N
+End:
+
+Reach: RG09N
+     Description: 1045' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237323.279
+     Canvas Y: 625611.586
+     From Canvas X: 2237488.74
+     From Canvas Y: 626501.564
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JG10A
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 4.4
+     Channel Loss: None
+End:
+
+Subbasin: G-10
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71595314969526
+     Longitude Degrees: -97.08296075087503
+     Canvas X: -95835.02536726571
+     Canvas Y: 1519477.1957493378
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0051
+     Downstream: JG10
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 69.7
+
+     Transform: SCS
+     Lag: 4
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG10
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237285.675
+     Canvas Y: 625656.712
+     Label X: -41.0
+     Label Y: 7.0
+     Downstream: JG10A
+End:
+
+Junction: JG10A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237323.279
+     Canvas Y: 625611.586
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RG09
+End:
+
+Reach: RG09
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237330.8
+     Canvas Y: 625027.459
+     From Canvas X: 2237323.279
+     From Canvas Y: 625611.586
+     Label X: -50.0
+     Label Y: 7.0
+     Downstream: JG09
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 4
+     Storage Outflow Table Name: RG09(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: G-09
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.716009046983324
+     Longitude Degrees: -97.0816957820332
+     Canvas X: -95723.01731920433
+     Canvas Y: 1519482.1828394951
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0325
+     Downstream: JG09
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 74.9
+
+     Transform: SCS
+     Lag: 9
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG09
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237330.8
+     Canvas Y: 625027.459
+     Label X: -57.0
+     Label Y: 7.0
+     Downstream: JG08
+End:
+
+Subbasin: G-08
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71480646519116
+     Longitude Degrees: -97.08247466333363
+     Canvas X: -95793.47494245393
+     Canvas Y: 1519348.2470081488
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0286
+     Downstream: JG08
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 74.4
+
+     Transform: SCS
+     Lag: 4
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG08
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237335.814
+     Canvas Y: 624947.236
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JG08A
+End:
+
+Subbasin: G-07-02
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71466928997322
+     Longitude Degrees: -97.08528042716466
+     Canvas X: -96041.93530125178
+     Canvas Y: 1519335.7117180044
+     Label X: -18.0
+     Label Y: 22.0
+     Area: 0.0403
+     Downstream: JG07-02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 78.5
+
+     Transform: SCS
+     Lag: 3
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG07-02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2236874.53
+     Canvas Y: 624974.813
+     Label X: -15.0
+     Label Y: 19.0
+     Downstream: RG07-01
+End:
+
+Reach: RG07-01
+     Description: 288' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237150.298
+     Canvas Y: 624897.096
+     From Canvas X: 2236874.53
+     From Canvas Y: 624974.813
+     Label X: -34.0
+     Label Y: -20.0
+     Downstream: JG07-01
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 1.2
+     Channel Loss: None
+End:
+
+Subbasin: G-07-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71275874548943
+     Longitude Degrees: -97.08394465458818
+     Canvas X: -95926.17258658103
+     Canvas Y: 1519120.3317470106
+     Label X: -22.0
+     Label Y: -29.0
+     Area: 0.0060
+     Downstream: JG07-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 71.3
+
+     Transform: SCS
+     Lag: 2
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG07-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237150.298
+     Canvas Y: 624897.096
+     Label X: 6.0
+     Label Y: 14.0
+     Downstream: RG07W
+End:
+
+Reach: RG07W
+     Description: 183' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237345.842
+     Canvas Y: 624887.069
+     From Canvas X: 2237150.298
+     From Canvas Y: 624897.096
+     Label X: -18.0
+     Label Y: -21.0
+     Downstream: JG08A
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 0.8
+     Channel Loss: None
+End:
+
+Junction: JG08A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237345.842
+     Canvas Y: 624887.069
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RG07
+End:
+
+Reach: RG07
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237546.401
+     Canvas Y: 624608.794
+     From Canvas X: 2237345.842
+     From Canvas Y: 624887.069
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JG07
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RG07(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: G-07
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71256761841081
+     Longitude Degrees: -97.08259519404862
+     Canvas X: -95806.99805771193
+     Canvas Y: 1519097.5592465575
+     Label X: -18.0
+     Label Y: -30.0
+     Area: 0.0099
+     Downstream: JG07
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 73.2
+
+     Transform: SCS
+     Lag: 3
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG07
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237546.401
+     Canvas Y: 624608.794
+     Label X: 0.0
+     Label Y: 13.0
+     Downstream: RG06N
+End:
+
+Reach: RG06N
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237681.778
+     Canvas Y: 624353.082
+     From Canvas X: 2237546.401
+     From Canvas Y: 624608.794
+     Label X: 3.0
+     Label Y: 5.0
+     Downstream: JG06N
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 2
+     Storage Outflow Table Name: RG06N(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: G-06-02
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71273243889082
+     Longitude Degrees: -97.08074237013089
+     Canvas X: -95642.82481082962
+     Canvas Y: 1519114.1571239238
+     Label X: -20.0
+     Label Y: 20.0
+     Area: 0.0029
+     Downstream: JG06-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 76.8
+
+     Transform: SCS
+     Lag: 3
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: G-06-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71246614163861
+     Longitude Degrees: -97.08105497577245
+     Canvas X: -95670.82776120897
+     Canvas Y: 1519084.6395524458
+     Label X: -19.0
+     Label Y: 19.0
+     Area: 0.0012
+     Downstream: JG06-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 77.5
+
+     Transform: SCS
+     Lag: 2
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG06-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237844.156
+     Canvas Y: 624349.023
+     Label X: 3.0
+     Label Y: -19.0
+     Downstream: RG06E
+End:
+
+Reach: RG06E
+     Description: 160' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237681.778
+     Canvas Y: 624353.082
+     From Canvas X: 2237844.156
+     From Canvas Y: 624349.023
+     Label X: -19.0
+     Label Y: -19.0
+     Downstream: JG06N
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 0.7
+     Channel Loss: None
+End:
+
+Junction: JG06N
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237681.778
+     Canvas Y: 624353.082
+     Label X: 0.0
+     Label Y: 16.0
+     Downstream: RG06S
+End:
+
+Reach: RG06S
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237671.75
+     Canvas Y: 624034.695
+     From Canvas X: 2237681.778
+     From Canvas Y: 624353.082
+     Label X: 6.0
+     Label Y: -9.0
+     Downstream: JG06
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RG06S(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: G-06
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.711795154257985
+     Longitude Degrees: -97.08186651947975
+     Canvas X: -95743.50012197888
+     Canvas Y: 1519010.2888154741
+     Label X: -44.0
+     Label Y: -6.0
+     Area: 0.0083
+     Downstream: JG06
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 73.4
+
+     Transform: SCS
+     Lag: 3
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG06
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237671.75
+     Canvas Y: 624034.695
+     Label X: 12.0
+     Label Y: 6.0
+     Downstream: JG06A
+End:
+
+Subbasin: G-05-06
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.70556963094809
+     Longitude Degrees: -97.08386502858183
+     Canvas X: -95928.31195226824
+     Canvas Y: 1518314.8851401561
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0241
+     Downstream: JG05-06
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 86.31
+
+     Transform: SCS
+     Lag: 91
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG05-06
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2236816.453
+     Canvas Y: 623590.718
+     Label X: -56.0
+     Label Y: -5.0
+     Downstream: RG05-05
+End:
+
+Reach: RG05-05
+     Description: 261' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2236881.308
+     Canvas Y: 623835.171
+     From Canvas X: 2236816.453
+     From Canvas Y: 623590.718
+     Label X: -51.0
+     Label Y: 0.0
+     Downstream: JG05-05
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 1.1
+     Channel Loss: None
+End:
+
+Subbasin: G-05-05
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.7073504208889
+     Longitude Degrees: -97.08344442930903
+     Canvas X: -95888.81366630722
+     Canvas Y: 1518513.9547957808
+     Label X: -19.0
+     Label Y: -28.0
+     Area: 0.0413
+     Downstream: JG05-05
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 85.5
+
+     Transform: SCS
+     Lag: 13
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG05-05
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2236881.308
+     Canvas Y: 623835.171
+     Label X: 13.0
+     Label Y: -13.0
+     Downstream: RG05-03S
+End:
+
+Reach: RG05-03S
+     Description: 412' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237165.672
+     Canvas Y: 624004.792
+     From Canvas X: 2236881.308
+     From Canvas Y: 623835.171
+     Label X: 8.0
+     Label Y: -11.0
+     Downstream: JG05-03
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 1.7
+     Channel Loss: None
+End:
+
+Subbasin: G-05-07
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71047527143213
+     Longitude Degrees: -97.08764364296078
+     Canvas X: -96256.43661458789
+     Canvas Y: 1518868.2636451083
+     Label X: -35.0
+     Label Y: 20.0
+     Area: 0.0225
+     Downstream: JG05-07
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 80.5
+
+     Transform: SCS
+     Lag: 12
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG05-07
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2236357.478
+     Canvas Y: 623850.138
+     Label X: -53.0
+     Label Y: 17.0
+     Downstream: RG05-04
+End:
+
+Reach: RG05-04
+     Description: 459' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2236656.809
+     Canvas Y: 624024.748
+     From Canvas X: 2236357.478
+     From Canvas Y: 623850.138
+     Label X: -4.0
+     Label Y: -16.0
+     Downstream: JG05-04
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 1.9
+     Channel Loss: None
+End:
+
+Subbasin: G-05-04
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71168832609815
+     Longitude Degrees: -97.08651389255488
+     Canvas X: -96154.90437258618
+     Canvas Y: 1519003.0134618564
+     Label X: -40.0
+     Label Y: 23.0
+     Area: 0.0191
+     Downstream: JG05-04
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 76.0
+
+     Transform: SCS
+     Lag: 9
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG05-04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2236656.809
+     Canvas Y: 624024.748
+     Label X: -27.0
+     Label Y: 17.0
+     Downstream: RG05-03W
+End:
+
+Reach: RG05-03W
+     Description: 525' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237165.672
+     Canvas Y: 624004.792
+     From Canvas X: 2236656.809
+     From Canvas Y: 624024.748
+     Label X: -28.0
+     Label Y: 7.0
+     Downstream: JG05-03
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 2.2
+     Channel Loss: None
+End:
+
+Subbasin: G-05-03
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.711046172848846
+     Longitude Degrees: -97.08428730048395
+     Canvas X: -95958.68355793564
+     Canvas Y: 1518928.8250845915
+     Label X: -21.0
+     Label Y: 21.0
+     Area: 0.0127
+     Downstream: JG05-03
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 77.4
+
+     Transform: SCS
+     Lag: 7
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG05-03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237165.672
+     Canvas Y: 624004.792
+     Label X: -24.0
+     Label Y: 18.0
+     Downstream: RG05-01W
+End:
+
+Reach: RG05-01W
+     Description: 370' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237551.415
+     Canvas Y: 623994.583
+     From Canvas X: 2237165.672
+     From Canvas Y: 624004.792
+     Label X: -23.0
+     Label Y: -15.0
+     Downstream: JG05-01
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 1.5
+     Channel Loss: None
+End:
+
+Subbasin: G-05-02
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.70855527610895
+     Longitude Degrees: -97.08217628595635
+     Canvas X: -95775.0460189044
+     Canvas Y: 1518647.6507475146
+     Label X: -7.0
+     Label Y: -29.0
+     Area: 0.0195
+     Downstream: JG05-02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 81.3
+
+     Transform: SCS
+     Lag: 3
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG05-02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237514.892
+     Canvas Y: 623675.528
+     Label X: 10.0
+     Label Y: -26.0
+     Downstream: RG05-01S
+End:
+
+Reach: RG05-01S
+     Description: 293' of Storm Sewer @ 3fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237551.415
+     Canvas Y: 623994.583
+     From Canvas X: 2237514.892
+     From Canvas Y: 623675.528
+     Label X: 6.0
+     Label Y: -6.0
+     Downstream: JG05-01
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 1.2
+     Channel Loss: None
+End:
+
+Subbasin: G-05-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71057498578389
+     Longitude Degrees: -97.08275500763699
+     Canvas X: -95823.68398732533
+     Canvas Y: 1518874.4937999235
+     Label X: -24.0
+     Label Y: 19.0
+     Area: 0.0083
+     Downstream: JG05-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 83.2
+
+     Transform: SCS
+     Lag: 4
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG05-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237551.415
+     Canvas Y: 623994.583
+     Label X: -22.0
+     Label Y: 22.0
+     Downstream: RG05W
+End:
+
+Reach: RG05W
+     Description: 130' of Open Channel @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237691.806
+     Canvas Y: 623992.076
+     From Canvas X: 2237551.415
+     From Canvas Y: 623994.583
+     Label X: -19.0
+     Label Y: -21.0
+     Downstream: JG06A
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 0.5
+     Channel Loss: None
+End:
+
+Junction: JG06A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2237691.806
+     Canvas Y: 623992.076
+     Label X: 7.0
+     Label Y: -24.0
+     Downstream: RG05E
+End:
+
+Reach: RG05E
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2238238.275
+     Canvas Y: 623994.815
+     From Canvas X: 2237691.806
+     From Canvas Y: 623992.076
+     Label X: -35.0
+     Label Y: 14.0
+     Downstream: JG05
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RG05E(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: G-05
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.70944388763401
+     Longitude Degrees: -97.08093766522458
+     Canvas X: -95664.29766841032
+     Canvas Y: 1518745.9506663296
+     Label X: -13.0
+     Label Y: -25.0
+     Area: 0.0202
+     Downstream: JG05
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 77.1
+
+     Transform: SCS
+     Lag: 7
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG05
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2238238.275
+     Canvas Y: 623994.815
+     Label X: 1.0
+     Label Y: 14.0
+     Downstream: RG04
+End:
+
+Reach: RG04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2238617.428
+     Canvas Y: 624074.636
+     From Canvas X: 2238238.275
+     From Canvas Y: 623994.815
+     Label X: -18.0
+     Label Y: -23.0
+     Downstream: JG04
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 2
+     Storage Outflow Table Name: RG04(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: G-04
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71086582548196
+     Longitude Degrees: -97.0798558632261
+     Canvas X: -95566.75086769402
+     Canvas Y: 1518904.1561597995
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0344
+     Downstream: JG04
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 76.7
+
+     Transform: SCS
+     Lag: 5
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2238617.428
+     Canvas Y: 624074.636
+     Label X: -10.0
+     Label Y: -25.0
+     Downstream: RG03
+End:
+
+Reach: RG03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239080.561
+     Canvas Y: 624035.108
+     From Canvas X: 2238617.428
+     From Canvas Y: 624074.636
+     Label X: -23.0
+     Label Y: 8.0
+     Downstream: JG03
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 1
+     Storage Outflow Table Name: RG03(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: G-03
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.7097411728852
+     Longitude Degrees: -97.07866507033218
+     Canvas X: -95462.80076780618
+     Canvas Y: 1518776.969186253
+     Label X: -10.0
+     Label Y: 25.0
+     Area: 0.0656
+     Downstream: JG03
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 77.3
+
+     Transform: SCS
+     Lag: 8
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239080.561
+     Canvas Y: 624035.108
+     Label X: -5.0
+     Label Y: 18.0
+     Downstream: JG03A
+End:
+
+Subbasin: G-02-02
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.70766006862115
+     Longitude Degrees: -97.07729252949437
+     Canvas X: -95343.97798607415
+     Canvas Y: 1518542.4536313536
+     Label X: -17.0
+     Label Y: -31.0
+     Area: 0.0231
+     Downstream: JG02-02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 73.2
+
+     Transform: SCS
+     Lag: 3
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG02-02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2238896.803
+     Canvas Y: 623560.785
+     Label X: 16.0
+     Label Y: -10.0
+     Downstream: RG02-01
+End:
+
+Reach: RG02-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239091.369
+     Canvas Y: 623924.971
+     From Canvas X: 2238896.803
+     From Canvas Y: 623560.785
+     Label X: 12.0
+     Label Y: -7.0
+     Downstream: JG02-01
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 1
+     Storage Outflow Table Name: RG02-01(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: G-02-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.70694848651999
+     Longitude Degrees: -97.07735684802473
+     Canvas X: -95350.57381339728
+     Canvas Y: 1518462.8027171637
+     Label X: -14.0
+     Label Y: -32.0
+     Area: 0.0266
+     Downstream: JG02-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 79.7
+
+     Transform: SCS
+     Lag: 9
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG02-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239091.369
+     Canvas Y: 623924.971
+     Label X: -53.0
+     Label Y: -7.0
+     Downstream: JG03A
+End:
+
+Junction: JG03A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239191.146
+     Canvas Y: 623989.826
+     Label X: 2.0
+     Label Y: -24.0
+     Downstream: RG02
+End:
+
+Reach: RG02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239435.599
+     Canvas Y: 623974.859
+     From Canvas X: 2239191.146
+     From Canvas Y: 623989.826
+     Label X: -11.0
+     Label Y: 11.0
+     Downstream: JG02
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 1
+     Storage Outflow Table Name: RG02(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: G-02
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71203561173782
+     Longitude Degrees: -97.07636064758782
+     Canvas X: -95255.9548352609
+     Canvas Y: 1519031.6934511592
+     Label X: -12.0
+     Label Y: 22.0
+     Area: 0.0215
+     Downstream: JG02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 76.3
+
+     Transform: SCS
+     Lag: 7
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239435.599
+     Canvas Y: 623974.859
+     Label X: -6.0
+     Label Y: -27.0
+     Downstream: RG01-02
+End:
+
+Reach: RG01-02
+     Description: 1100' of Box Culvert @ 5fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240328.603
+     Canvas Y: 624164.435
+     From Canvas X: 2239435.599
+     From Canvas Y: 623974.859
+     Label X: -19.0
+     Label Y: 12.0
+     Downstream: JG02A
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 3.7
+     Channel Loss: None
+End:
+
+Junction: JG02A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240328.603
+     Canvas Y: 624164.435
+     Label X: -35.0
+     Label Y: -20.0
+     Downstream: JG01-01A
+End:
+
+Subbasin: G-01-02
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.711210806638015
+     Longitude Degrees: -97.07494842599539
+     Canvas X: -95132.026320159
+     Canvas Y: 1518937.8792149578
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0326
+     Downstream: JG01-02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 72.3
+
+     Transform: SCS
+     Lag: 6
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG01-02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2239845.527
+     Canvas Y: 624419.773
+     Label X: -11.0
+     Label Y: 20.0
+     Downstream: RG01-01
+End:
+
+Reach: RG01-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240412.358
+     Canvas Y: 624298.564
+     From Canvas X: 2239845.527
+     From Canvas Y: 624419.773
+     Label X: -44.0
+     Label Y: -12.0
+     Downstream: JG01-01
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 1
+     Storage Outflow Table Name: RG01-01(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: G-01-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.711775149527746
+     Longitude Degrees: -97.07317209487762
+     Canvas X: -94974.115259721
+     Canvas Y: 1518999.323547056
+     Label X: -45.0
+     Label Y: 21.0
+     Area: 0.0098
+     Downstream: JG01-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 68.2
+
+     Transform: SCS
+     Lag: 3
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG01-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240412.358
+     Canvas Y: 624298.564
+     Label X: -6.0
+     Label Y: 17.0
+     Downstream: JG01-01A
+End:
+
+Junction: JG01-01A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240507.554
+     Canvas Y: 624252.801
+     Label X: -13.0
+     Label Y: 16.0
+     Downstream: RG01
+End:
+
+Reach: RG01
+     Description: 155' of Open Channel @ 3fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240733.112
+     Canvas Y: 624147.345
+     From Canvas X: 2240507.554
+     From Canvas Y: 624252.801
+     Label X: -2.0
+     Label Y: 5.0
+     Downstream: JE05A
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 0.9
+     Channel Loss: None
+End:
+
+Subbasin: G-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71058825396508
+     Longitude Degrees: -97.07327709554701
+     Canvas X: -94984.9089701712
+     Canvas Y: 1518866.4652556663
+     Label X: 18.0
+     Label Y: -11.0
+     Area: 0.0139
+     Downstream: JG01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 73.6
+
+     Transform: SCS
+     Lag: 7
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JG01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240548.565
+     Canvas Y: 624129.769
+     Label X: -11.0
+     Label Y: -30.0
+     Downstream: JE05A
+End:
+
+Junction: JE05A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240733.112
+     Canvas Y: 624147.345
+     Label X: 15.0
+     Label Y: 10.0
+     Downstream: RE04
+End:
+
+Reach: RE04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2241263.32
+     Canvas Y: 624003.808
+     From Canvas X: 2240733.112
+     From Canvas Y: 624147.345
+     Label X: -6.0
+     Label Y: 7.0
+     Downstream: JE04
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 2
+     Storage Outflow Table Name: RE04(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: E-04
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.711062900398254
+     Longitude Degrees: -97.07074398116275
+     Canvas X: -94760.138977392
+     Canvas Y: 1518917.1092200296
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0234
+     Downstream: JE04
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 74.4
+
+     Transform: SCS
+     Lag: 7
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2241263.32
+     Canvas Y: 624003.808
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RE03
+End:
+
+Reach: RE03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2241831.609
+     Canvas Y: 623725.522
+     From Canvas X: 2241263.32
+     From Canvas Y: 624003.808
+     Label X: -18.0
+     Label Y: 17.0
+     Downstream: JE03
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RE03(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: E-03
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71278680959707
+     Longitude Degrees: -97.06850840155
+     Canvas X: -94560.12852611222
+     Canvas Y: 1519108.0053718884
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0646
+     Downstream: JE03
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 74.8
+
+     Transform: SCS
+     Lag: 9
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2241831.609
+     Canvas Y: 623725.522
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JE03A
+End:
+
+Subbasin: E-02-04
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.705181242631085
+     Longitude Degrees: -97.07479160239605
+     Canvas X: -95125.78773563792
+     Canvas Y: 1518262.2551423747
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0918
+     Downstream: JE02-04
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 78.6
+
+     Transform: SCS
+     Lag: 13
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE02-04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240179.47
+     Canvas Y: 623499.964
+     Label X: -46.0
+     Label Y: 18.0
+     Downstream: RE02-02
+End:
+
+Reach: RE02-02
+     Description: 365' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240545.636
+     Canvas Y: 623532.187
+     From Canvas X: 2240179.47
+     From Canvas Y: 623499.964
+     Label X: -19.0
+     Label Y: 16.0
+     Downstream: JE02-02
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 1.5
+     Channel Loss: None
+End:
+
+Subbasin: E-02-03
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.7044324091569
+     Longitude Degrees: -97.07232172111016
+     Canvas X: -94908.14370719042
+     Canvas Y: 1518175.8970667084
+     Label X: -30.0
+     Label Y: -30.0
+     Area: 0.0165
+     Downstream: JE02-03
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 77.5
+
+     Transform: SCS
+     Lag: 5
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE02-03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240574.929
+     Canvas Y: 622931.675
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RE02-02S
+End:
+
+Reach: RE02-02S
+     Description: 632' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240545.636
+     Canvas Y: 623532.187
+     From Canvas X: 2240574.929
+     From Canvas Y: 622931.675
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JE02-02
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 2.6
+     Channel Loss: None
+End:
+
+Subbasin: E-02-02
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.7081497845984
+     Longitude Degrees: -97.0725227899721
+     Canvas X: -94921.238929149
+     Canvas Y: 1518592.539734742
+     Label X: -14.0
+     Label Y: -42.0
+     Area: 0.0137
+     Downstream: JE02-02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 77.2
+
+     Transform: SCS
+     Lag: 8
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE02-02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2240545.636
+     Canvas Y: 623532.187
+     Label X: 7.0
+     Label Y: 13.0
+     Downstream: RE02-01
+End:
+
+Reach: RE02-01
+     Description: 1297' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2241802.316
+     Canvas Y: 623605.42
+     From Canvas X: 2240545.636
+     From Canvas Y: 623532.187
+     Label X: -8.0
+     Label Y: -18.0
+     Downstream: JE02-01
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 5.4
+     Channel Loss: None
+End:
+
+Subbasin: E-02-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.7069479288755
+     Longitude Degrees: -97.07000117506593
+     Canvas X: -94699.59445321097
+     Canvas Y: 1518455.385158013
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0920
+     Downstream: JE02-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 74.8
+
+     Transform: SCS
+     Lag: 11
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE02-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2241802.316
+     Canvas Y: 623605.42
+     Label X: 1.0
+     Label Y: -33.0
+     Downstream: JE03A
+End:
+
+Junction: JE03A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2241884.337
+     Canvas Y: 623661.077
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RE02
+End:
+
+Reach: RE02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242561.011
+     Canvas Y: 623461.883
+     From Canvas X: 2241884.337
+     From Canvas Y: 623661.077
+     Label X: -67.0
+     Label Y: -22.0
+     Downstream: JE02
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RE02(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: E-02
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.70659741387674
+     Longitude Degrees: -97.06731211535768
+     Canvas X: -94462.0523025972
+     Canvas Y: 1518413.4421832412
+     Label X: -14.0
+     Label Y: -30.0
+     Area: 0.0350
+     Downstream: JE02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 84.0
+
+     Transform: SCS
+     Lag: 12
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242561.011
+     Canvas Y: 623461.883
+     Label X: -30.0
+     Label Y: 17.0
+     Downstream: RE01W
+End:
+
+Reach: RE01W
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242827.58
+     Canvas Y: 623464.813
+     From Canvas X: 2242561.011
+     From Canvas Y: 623461.883
+     Label X: -19.0
+     Label Y: 17.0
+     Downstream: JE01W
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 1
+     Storage Outflow Table Name: RE01W(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: E-01-02
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.703208496694295
+     Longitude Degrees: -97.06793913674046
+     Canvas X: -94521.81083095727
+     Canvas Y: 1518034.4195105203
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0296
+     Downstream: JE01-02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 72.1
+
+     Transform: SCS
+     Lag: 8
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE01-02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242203.634
+     Canvas Y: 621853.684
+     Label X: 16.0
+     Label Y: -1.0
+     Downstream: RE01-01
+End:
+
+Reach: RE01-01
+     Description: 527' of Open Channel @ 3fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242332.524
+     Canvas Y: 622380.962
+     From Canvas X: 2242203.634
+     From Canvas Y: 621853.684
+     Label X: -53.0
+     Label Y: 4.0
+     Downstream: JE01-01
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 2.9
+     Channel Loss: None
+End:
+
+Subbasin: E-01-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.70494291546499
+     Longitude Degrees: -97.06567454521836
+     Canvas X: -94319.20451274017
+     Canvas Y: 1518226.4690394532
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0178
+     Downstream: JE01-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 72.6
+
+     Transform: SCS
+     Lag: 5
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE01-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242332.524
+     Canvas Y: 622380.962
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RE01S
+End:
+
+Reach: RE01S
+     Description: 818' of Paved Flow @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242827.58
+     Canvas Y: 623464.813
+     From Canvas X: 2242332.524
+     From Canvas Y: 622380.962
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JE01W
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 3.4
+     Channel Loss: None
+End:
+
+Junction: JE01W
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242827.58
+     Canvas Y: 623464.813
+     Label X: 13.0
+     Label Y: -16.0
+     Downstream: RE01E
+End:
+
+Reach: RE01E
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243524.759
+     Canvas Y: 623464.813
+     From Canvas X: 2242827.58
+     From Canvas Y: 623464.813
+     Label X: -21.0
+     Label Y: -17.0
+     Downstream: JE01
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 4
+     Storage Outflow Table Name: RE01E(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: E-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.707563629088334
+     Longitude Degrees: -97.06455043911348
+     Canvas X: -94216.42895217662
+     Canvas Y: 1518518.9417371077
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0431
+     Downstream: JE01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 70.7
+
+     Transform: SCS
+     Lag: 12
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JE01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243524.759
+     Canvas Y: 623464.813
+     Label X: -19.0
+     Label Y: -20.0
+     Downstream: JD03A
+End:
+
+Subbasin: D-19
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:52:45
+     Latitude Degrees:  36.740635854778986
+     Longitude Degrees: -97.05568530063542
+     Canvas X: -90700.8747837762
+     Canvas Y: 1524039.2503074554
+     Label X: 8.0
+     Label Y: 21.0
+     Area: 0.0450
+     Downstream: PONDD19IN
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 85.9
+
+     Transform: SCS
+     Lag: 15
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: PONDD19IN
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244854.33
+     Canvas Y: 634696.347
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: PONDD19
+End:
+
+Reservoir: PONDD19
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244831.504
+     Canvas Y: 634525.15
+     Label X: 16.0
+     Label Y: 0.0
+     Rating Table Name: PONDD19(Ark Tribs Existing)
+     Downstream: RD18
+
+     Route: Modified Puls
+     Routing Curve: Elevation-Area-Outflow
+     Initial Outflow Equals Inflow: Yes
+     Elevation-Area Table: PONDD19(Ark Tribs Existing)
+     Elevation-Outflow Table: PONDD19(Ark Tribs Existing)
+     Primary Table: Elevation-Outflow
+End:
+
+Reach: RD18
+     Description: 303' of Open Channel @ 3fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244694.546
+     Canvas Y: 634211.289
+     From Canvas X: 2244831.504
+     From Canvas Y: 634525.15
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD18
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 1.7
+     Channel Loss: None
+End:
+
+Subbasin: D-18
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.740260703244964
+     Longitude Degrees: -97.05786709231576
+     Canvas X: -93584.17793527266
+     Canvas Y: 1522175.29223128
+     Label X: -14.0
+     Label Y: 23.0
+     Area: 0.0362
+     Downstream: JD18
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 85.9
+
+     Transform: SCS
+     Lag: 12
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD18
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244694.546
+     Canvas Y: 634211.289
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD18A
+End:
+
+Subbasin: D-18-02
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.74021224481974
+     Longitude Degrees: -97.06206364791292
+     Canvas X: -93955.47133637902
+     Canvas Y: 1522174.0042997303
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0308
+     Downstream: JD18-02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 84.0
+
+     Transform: SCS
+     Lag: 5
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD18-02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243724.428
+     Canvas Y: 634502.324
+     Label X: -16.0
+     Label Y: 19.0
+     Downstream: RD18-01
+End:
+
+Reach: RD18-01
+     Description: 519' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244135.302
+     Canvas Y: 634262.648
+     From Canvas X: 2243724.428
+     From Canvas Y: 634502.324
+     Label X: -8.0
+     Label Y: 13.0
+     Downstream: JD18-01
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 2.2
+     Channel Loss: None
+End:
+
+Subbasin: D-18-01
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.74121022322765
+     Longitude Degrees: -97.06006553195915
+     Canvas X: -93777.46816432098
+     Canvas Y: 1522283.8322016362
+     Label X: -21.0
+     Label Y: 25.0
+     Area: 0.0275
+     Downstream: JD18-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 85.4
+
+     Transform: SCS
+     Lag: 13
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: D-18-03
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.738582157664524
+     Longitude Degrees: -97.06121602606525
+     Canvas X: -93882.52889009302
+     Canvas Y: 1521990.5514119952
+     Label X: -58.0
+     Label Y: -3.0
+     Area: 0.0072
+     Downstream: JD18-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 90.2
+
+     Transform: SCS
+     Lag: 3
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD18-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244135.302
+     Canvas Y: 634262.648
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD18W
+End:
+
+Reach: RD18W
+     Description: 677' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244684.772
+     Canvas Y: 634101.192
+     From Canvas X: 2244135.302
+     From Canvas Y: 634262.648
+     Label X: -33.0
+     Label Y: -18.0
+     Downstream: JD18A
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 2.8
+     Channel Loss: None
+End:
+
+Junction: JD18A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244684.772
+     Canvas Y: 634101.192
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD17
+End:
+
+Reach: RD17
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244477.696
+     Canvas Y: 633321.063
+     From Canvas X: 2244684.772
+     From Canvas Y: 634101.192
+     Label X: -33.0
+     Label Y: 17.0
+     Downstream: JD17
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RD17(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-17
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.737240757062644
+     Longitude Degrees: -97.05645069628433
+     Canvas X: -93462.6427915457
+     Canvas Y: 1521835.5801138328
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0456
+     Downstream: JD17
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 85.1
+
+     Transform: SCS
+     Lag: 9
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD17
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244477.696
+     Canvas Y: 633321.063
+     Label X: 22.0
+     Label Y: -2.0
+     Downstream: JD17A
+End:
+
+Subbasin: D-15-01
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.737029624328954
+     Longitude Degrees: -97.05989100643191
+     Canvas X: -93767.25318905445
+     Canvas Y: 1521815.316348
+     Label X: -17.0
+     Label Y: 25.0
+     Area: 0.0249
+     Downstream: JD15-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 87.5
+
+     Transform: SCS
+     Lag: 7
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD15-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244283.673
+     Canvas Y: 633292.53
+     Label X: -57.0
+     Label Y: -7.0
+     Downstream: JD17A
+End:
+
+Junction: JD17A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244426.337
+     Canvas Y: 633184.105
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD16
+End:
+
+Reach: RD16
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244345.467
+     Canvas Y: 633026.417
+     From Canvas X: 2244426.337
+     From Canvas Y: 633184.105
+     Label X: -27.0
+     Label Y: 8.0
+     Downstream: JD16
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 1
+     Storage Outflow Table Name: RD16(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-16-01
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.73521460230909
+     Longitude Degrees: -97.05733215204218
+     Canvas X: -93543.14620080155
+     Canvas Y: 1521609.461809422
+     Label X: 17.0
+     Label Y: -7.0
+     Area: 0.0048
+     Downstream: PONDD16-01IN
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 83.7
+
+     Transform: SCS
+     Lag: 2
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: PONDD16-01IN
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244620.361
+     Canvas Y: 632967.255
+     Label X: -63.0
+     Label Y: -21.0
+     Downstream: PONDD16-01
+End:
+
+Reservoir: PONDD16-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244530.846
+     Canvas Y: 633073.748
+     Label X: 18.0
+     Label Y: -4.0
+     Rating Table Name: PONDD16-01(Ark Tribs Existing)
+     Downstream: JD16
+
+     Route: Modified Puls
+     Routing Curve: Elevation-Area-Outflow
+     Initial Outflow Equals Inflow: Yes
+     Elevation-Area Table: PONDD16-01(Ark Tribs Existing)
+     Elevation-Outflow Table: PONDD16-01(Ark Tribs Existing)
+     Primary Table: Elevation-Outflow
+End:
+
+Subbasin: D-16
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.73554850858388
+     Longitude Degrees: -97.05741464384477
+     Canvas X: -93550.02779082254
+     Canvas Y: 1521646.949762116
+     Label X: 22.0
+     Label Y: -4.0
+     Area: 0.0039
+     Downstream: JD16
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 84.4
+
+     Transform: SCS
+     Lag: 3
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD16
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244345.467
+     Canvas Y: 633026.417
+     Label X: 6.0
+     Label Y: -22.0
+     Downstream: JD15
+End:
+
+Subbasin: D-15
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.73432253463131
+     Longitude Degrees: -97.05783030244534
+     Canvas X: -93588.32865743409
+     Canvas Y: 1521510.0160136647
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0163
+     Downstream: JD15
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 85.0
+
+     Transform: SCS
+     Lag: 6
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD15
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244276.443
+     Canvas Y: 633018.529
+     Label X: -20.0
+     Label Y: 18.0
+     Downstream: RD14
+End:
+
+Reach: RD14
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244130.506
+     Canvas Y: 632549.165
+     From Canvas X: 2244276.443
+     From Canvas Y: 633018.529
+     Label X: -36.0
+     Label Y: 44.0
+     Downstream: JD14
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RD14(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-14
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.735622021679426
+     Longitude Degrees: -97.06044802266068
+     Canvas X: -93818.28938044346
+     Canvas Y: 1521658.1755829183
+     Label X: -31.0
+     Label Y: 19.0
+     Area: 0.0173
+     Downstream: JD14
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 86.8
+
+     Transform: SCS
+     Lag: 7
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD14
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244130.506
+     Canvas Y: 632549.165
+     Label X: 18.0
+     Label Y: -1.0
+     Downstream: RD13
+End:
+
+Reach: RD13
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244078.236
+     Canvas Y: 632139.802
+     From Canvas X: 2244130.506
+     From Canvas Y: 632549.165
+     Label X: 10.0
+     Label Y: -4.0
+     Downstream: JD13
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 2
+     Storage Outflow Table Name: RD13(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-13
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.733945877389665
+     Longitude Degrees: -97.05743424449933
+     Canvas X: -93553.75961226656
+     Canvas Y: 1521467.4300344842
+     Label X: -39.0
+     Label Y: 9.0
+     Area: 0.0221
+     Downstream: JD13
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 87.1
+
+     Transform: SCS
+     Lag: 11
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD13
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244078.236
+     Canvas Y: 632139.802
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD12
+End:
+
+Reach: RD12
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243747.255
+     Canvas Y: 631591.971
+     From Canvas X: 2244078.236
+     From Canvas Y: 632139.802
+     Label X: 16.0
+     Label Y: -12.0
+     Downstream: JD12
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 4
+     Storage Outflow Table Name: RD12(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-12
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.73334493533789
+     Longitude Degrees: -97.06046334239267
+     Canvas X: -93822.49137515773
+     Canvas Y: 1521403.0941782584
+     Label X: -10.0
+     Label Y: 23.0
+     Area: 0.0699
+     Downstream: JD12
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 85.1
+
+     Transform: SCS
+     Lag: 15
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD12
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243747.255
+     Canvas Y: 631591.971
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD11
+End:
+
+Reach: RD11
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243518.992
+     Canvas Y: 631072.673
+     From Canvas X: 2243747.255
+     From Canvas Y: 631591.971
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD11
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 5
+     Storage Outflow Table Name: RD11(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-11
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.73068579212135
+     Longitude Degrees: -97.06061292078194
+     Canvas X: -93839.04929334295
+     Canvas Y: 1521105.3448068362
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0254
+     Downstream: JD11
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 81.0
+
+     Transform: SCS
+     Lag: 5
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD11
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243518.992
+     Canvas Y: 631072.673
+     Label X: -34.0
+     Label Y: 20.0
+     Downstream: RD10
+End:
+
+Reach: RD10
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243324.968
+     Canvas Y: 630382.177
+     From Canvas X: 2243518.992
+     From Canvas Y: 631072.673
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD10
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 5
+     Storage Outflow Table Name: RD10(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-10
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.72887218658251
+     Longitude Degrees: -97.06080609219539
+     Canvas X: -93858.40767768463
+     Canvas Y: 1520902.3621932992
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0305
+     Downstream: JD10
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 82.4
+
+     Transform: SCS
+     Lag: 4
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD10
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243324.968
+     Canvas Y: 630382.177
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD10A
+End:
+
+Subbasin: D-09-08
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.73561022764622
+     Longitude Degrees: -97.06847797342539
+     Canvas X: -94528.6875870725
+     Canvas Y: 1521664.8116338085
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0366
+     Downstream: JD09-08
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 95.4
+
+     Transform: SCS
+     Lag: 13
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD09-08
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2241720.493
+     Canvas Y: 632430.961
+     Label X: -69.0
+     Label Y: -11.0
+     Downstream: RD09-06
+End:
+
+Reach: RD09-06
+     Description: 1021' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242089.668
+     Canvas Y: 631922.098
+     From Canvas X: 2241720.493
+     From Canvas Y: 632430.961
+     Label X: 3.0
+     Label Y: 10.0
+     Downstream: JD09-06
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 4.3
+     Channel Loss: None
+End:
+
+Subbasin: D-09-06
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.731610696576034
+     Longitude Degrees: -97.06803487020348
+     Canvas X: -94494.52343664241
+     Canvas Y: 1521216.3136931811
+     Label X: -28.0
+     Label Y: 21.0
+     Area: 0.0643
+     Downstream: JD09-06
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 92.1
+
+     Transform: SCS
+     Lag: 10
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD09-06
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242089.668
+     Canvas Y: 631922.098
+     Label X: -3.0
+     Label Y: 18.0
+     Downstream: RD09-05W
+End:
+
+Reach: RD09-05W
+     Description: 319' of Open Channel @ 3fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242523.698
+     Canvas Y: 631857.243
+     From Canvas X: 2242089.668
+     From Canvas Y: 631922.098
+     Label X: -8.0
+     Label Y: 8.0
+     Downstream: JD09-07A
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 1.8
+     Channel Loss: None
+End:
+
+Subbasin: D-09-12
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.737831994982805
+     Longitude Degrees: -97.06431320421162
+     Canvas X: -94157.45653292582
+     Canvas Y: 1521909.576499787
+     Label X: -24.0
+     Label Y: 21.0
+     Area: 0.0301
+     Downstream: JD09-12
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 84.47
+
+     Transform: SCS
+     Lag: 8
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD09-12
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242690.026
+     Canvas Y: 633296.795
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD09-10
+End:
+
+Reach: RD09-10
+     Description: 616' of Open Channel @ 3fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242649.823
+     Canvas Y: 632717.848
+     From Canvas X: 2242690.026
+     From Canvas Y: 633296.795
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD09-10
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 3.4
+     Channel Loss: None
+End:
+
+Subbasin: D-09-10
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.73544635452756
+     Longitude Degrees: -97.06449639035007
+     Canvas X: -94176.65569376541
+     Canvas Y: 1521642.5002526767
+     Label X: -29.0
+     Label Y: 21.0
+     Area: 0.0078
+     Downstream: JD09-10
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 81.89
+
+     Transform: SCS
+     Lag: 7
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD09-10
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242649.823
+     Canvas Y: 632717.848
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD09-07NE1
+End:
+
+Reach: RD09-07NE1
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242677.119
+     Canvas Y: 632444.888
+     From Canvas X: 2242649.823
+     From Canvas Y: 632717.848
+     Label X: 13.0
+     Label Y: 2.0
+     Downstream: JD09-07N
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 2
+     Storage Outflow Table Name: RD09-07NE1(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Junction: JD09-07N
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242677.119
+     Canvas Y: 632444.888
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD09-07NE2
+End:
+
+Reach: RD09-07NE2
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242579.633
+     Canvas Y: 632078.342
+     From Canvas X: 2242677.119
+     From Canvas Y: 632444.888
+     Label X: 4.0
+     Label Y: 6.0
+     Downstream: JD09-07
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 1
+     Storage Outflow Table Name: RD09-07NE2(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-09-11
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.73635847095555
+     Longitude Degrees: -97.06620148188435
+     Canvas X: -94326.35341847701
+     Canvas Y: 1521746.3735548316
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0167
+     Downstream: POND09-11IN
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 89.4
+
+     Transform: SCS
+     Lag: 4
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: POND09-11IN
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242221.209
+     Canvas Y: 633122.797
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: PONDD09-11
+End:
+
+Reservoir: PONDD09-11
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242276.867
+     Canvas Y: 633002.695
+     Label X: -72.0
+     Label Y: -6.0
+     Rating Table Name: PONDD09-11(Ark Tribs Existing)
+     Downstream: RD09-09
+
+     Route: Modified Puls
+     Routing Curve: Elevation-Area-Outflow
+     Initial Outflow Equals Inflow: Yes
+     Elevation-Area Table: PONDD09-11(Ark Tribs Existing)
+     Elevation-Outflow Table: PONDD09-11(Ark Tribs Existing)
+     Primary Table: Elevation-Outflow
+End:
+
+Reach: RD09-09
+     Description: 442' of Open Channel @ 3fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242405.757
+     Canvas Y: 632580.872
+     From Canvas X: 2242276.867
+     From Canvas Y: 633002.695
+     Label X: 5.0
+     Label Y: 9.0
+     Downstream: JD09-09
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 2.5
+     Channel Loss: None
+End:
+
+Subbasin: D-09-09
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.73458859039768
+     Longitude Degrees: -97.06575128845763
+     Canvas X: -94288.75034008163
+     Canvas Y: 1521547.65134526
+     Label X: -26.0
+     Label Y: 23.0
+     Area: 0.0101
+     Downstream: JD09-09
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 91.6
+
+     Transform: SCS
+     Lag: 4
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD09-09
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242405.757
+     Canvas Y: 632580.872
+     Label X: 4.0
+     Label Y: 15.0
+     Downstream: RD09-07NW
+End:
+
+Reach: RD09-07NW
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242579.633
+     Canvas Y: 632078.342
+     From Canvas X: 2242405.757
+     From Canvas Y: 632580.872
+     Label X: -50.0
+     Label Y: 5.0
+     Downstream: JD09-07
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 1
+     Storage Outflow Table Name: RD09-07NW(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-09-07
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.73451413781346
+     Longitude Degrees: -97.06369493010463
+     Canvas X: -94106.92193674645
+     Canvas Y: 1521537.272321985
+     Label X: 18.0
+     Label Y: -2.0
+     Area: 0.0297
+     Downstream: JD09-07
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 86.1
+
+     Transform: SCS
+     Lag: 12
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD09-07
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242579.633
+     Canvas Y: 632078.342
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD09-05N
+End:
+
+Reach: RD09-05N
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242523.698
+     Canvas Y: 631857.243
+     From Canvas X: 2242579.633
+     From Canvas Y: 632078.342
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD09-07A
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RD09-05N(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Junction: JD09-07A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242523.698
+     Canvas Y: 631857.243
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD09-05S
+End:
+
+Reach: RD09-05S
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242470.202
+     Canvas Y: 631570.255
+     From Canvas X: 2242523.698
+     From Canvas Y: 631857.243
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD09-05
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 2
+     Storage Outflow Table Name: RD09-05S(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-09-05
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.73213203410477
+     Longitude Degrees: -97.06524629870785
+     Canvas X: -94247.15986866265
+     Canvas Y: 1521271.9486295267
+     Label X: -56.0
+     Label Y: -6.0
+     Area: 0.0224
+     Downstream: JD09-05
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 89.4
+
+     Transform: SCS
+     Lag: 5
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD09-05
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242470.202
+     Canvas Y: 631570.255
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD09-04
+End:
+
+Reach: RD09-04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242760.017
+     Canvas Y: 631186.804
+     From Canvas X: 2242470.202
+     From Canvas Y: 631570.255
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD09-04
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 2
+     Storage Outflow Table Name: RD09-04(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-09-04
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.730985206629406
+     Longitude Degrees: -97.06506424620962
+     Canvas X: -94232.4934631777
+     Canvas Y: 1521143.2920296628
+     Label X: -56.0
+     Label Y: 9.0
+     Area: 0.0147
+     Downstream: JD09-04
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 90.2
+
+     Transform: SCS
+     Lag: 5
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD09-04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242760.017
+     Canvas Y: 631186.804
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD09-03
+End:
+
+Reach: RD09-03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242839.909
+     Canvas Y: 630918.595
+     From Canvas X: 2242760.017
+     From Canvas Y: 631186.804
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD09-03
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 1
+     Storage Outflow Table Name: RD09-03(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-09-03
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.73006372439456
+     Longitude Degrees: -97.0648068301717
+     Canvas X: -94210.87601676185
+     Canvas Y: 1521039.8056328136
+     Label X: -54.0
+     Label Y: 8.0
+     Area: 0.0157
+     Downstream: JD09-03
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 88.5
+
+     Transform: SCS
+     Lag: 3
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD09-03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242839.909
+     Canvas Y: 630918.595
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD09-02
+End:
+
+Reach: RD09-02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243136.651
+     Canvas Y: 630410.71
+     From Canvas X: 2242839.909
+     From Canvas Y: 630918.595
+     Label X: 6.0
+     Label Y: 9.0
+     Downstream: JD09-02
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 5
+     Storage Outflow Table Name: RD09-02(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-09-02
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.72883672532404
+     Longitude Degrees: -97.06455296574563
+     Canvas X: -94189.9556511606
+     Canvas Y: 1520902.0966572012
+     Label X: -59.0
+     Label Y: 2.0
+     Area: 0.0289
+     Downstream: JD09-02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 85.2
+
+     Transform: SCS
+     Lag: 6
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD09-02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243136.651
+     Canvas Y: 630410.71
+     Label X: -66.0
+     Label Y: -8.0
+     Downstream: JD10A
+End:
+
+Junction: JD10A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243245.076
+     Canvas Y: 630228.1
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD09
+End:
+
+Reach: RD09
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243090.999
+     Canvas Y: 629257.982
+     From Canvas X: 2243245.076
+     From Canvas Y: 630228.1
+     Label X: -45.0
+     Label Y: 13.0
+     Downstream: JD09N
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 16
+     Storage Outflow Table Name: RD09(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-09
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.72628623265493
+     Longitude Degrees: -97.06221974501945
+     Canvas X: -93986.71837040561
+     Canvas Y: 1520614.0621858707
+     Label X: -1.0
+     Label Y: 22.0
+     Area: 0.0639
+     Downstream: JD09N
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 80.8
+
+     Transform: SCS
+     Lag: 9
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD09N
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243090.999
+     Canvas Y: 629257.982
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD09
+End:
+
+Subbasin: D-09-01
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.72639876643743
+     Longitude Degrees: -97.06581927636297
+     Canvas X: -94305.0553132431
+     Canvas Y: 1520630.2349397962
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0281
+     Downstream: POND09-01IN
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 89.9
+
+     Transform: SCS
+     Lag: 9
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: POND09-01IN
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242503.222
+     Canvas Y: 629514.778
+     Label X: -76.0
+     Label Y: -19.0
+     Downstream: PONDD09-01
+End:
+
+Reservoir: PONDD09-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242737.191
+     Canvas Y: 629349.288
+     Label X: -14.0
+     Label Y: 19.0
+     Rating Table Name: PONDD09-01(Ark Tribs Existing)
+     Downstream: RD09W
+
+     Route: Modified Puls
+     Routing Curve: Elevation-Area-Outflow
+     Initial Outflow Equals Inflow: Yes
+     Elevation-Area Table: PONDD09-01(Ark Tribs Existing)
+     Elevation-Outflow Table: PONDD09-01(Ark Tribs Existing)
+     Primary Table: Elevation-Outflow
+End:
+
+Reach: RD09W
+     Description: 314' of Open Channel @ 3fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242931.215
+     Canvas Y: 629240.863
+     From Canvas X: 2242737.191
+     From Canvas Y: 629349.288
+     Label X: 0.0
+     Label Y: 6.0
+     Downstream: JD09W
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 1.7
+     Channel Loss: None
+End:
+
+Junction: JD09W
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242931.215
+     Canvas Y: 629240.863
+     Label X: -50.0
+     Label Y: -12.0
+     Downstream: JD09
+End:
+
+Junction: JD09
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243011.107
+     Canvas Y: 629126.731
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD08
+End:
+
+Reach: RD08
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242936.921
+     Canvas Y: 628938.414
+     From Canvas X: 2243011.107
+     From Canvas Y: 629126.731
+     Label X: -40.0
+     Label Y: 0.0
+     Downstream: JD08
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 2
+     Storage Outflow Table Name: RD08(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-08
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.724347463495896
+     Longitude Degrees: -97.06304300965293
+     Canvas X: -94061.98860588577
+     Canvas Y: 1520397.6821467178
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0049
+     Downstream: JD08
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 77.7
+
+     Transform: SCS
+     Lag: 4
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD08
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242936.921
+     Canvas Y: 628938.414
+     Label X: -44.0
+     Label Y: -9.0
+     Downstream: RD07
+End:
+
+Reach: RD07
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242628.766
+     Canvas Y: 627751.447
+     From Canvas X: 2242936.921
+     From Canvas Y: 628938.414
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD07
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 5
+     Storage Outflow Table Name: RD07(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-07
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.72302842230967
+     Longitude Degrees: -97.06487834199635
+     Canvas X: -94226.03468804504
+     Canvas Y: 1520251.7321807435
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0513
+     Downstream: JD07
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 74.7
+
+     Transform: SCS
+     Lag: 6
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD07
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242628.766
+     Canvas Y: 627751.447
+     Label X: -41.0
+     Label Y: -3.0
+     Downstream: JD07A
+End:
+
+Subbasin: D-06-01
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.72195010998852
+     Longitude Degrees: -97.06235161189696
+     Canvas X: -94003.8160956986
+     Canvas Y: 1520128.4299252825
+     Label X: 4.0
+     Label Y: 21.0
+     Area: 0.0411
+     Downstream: JD06-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 84.1
+
+     Transform: SCS
+     Lag: 7
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD06-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242839.909
+     Canvas Y: 627734.327
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD07A
+End:
+
+Junction: JD07A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242611.646
+     Canvas Y: 627563.13
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD06N
+End:
+
+Reach: RD06N
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242463.832
+     Canvas Y: 626773.604
+     From Canvas X: 2242611.646
+     From Canvas Y: 627563.13
+     Label X: -49.0
+     Label Y: 13.0
+     Downstream: JD06N
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 5
+     Storage Outflow Table Name: RD06N(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-06-04
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.72485226935892
+     Longitude Degrees: -97.06840210686647
+     Canvas X: -94535.52567182643
+     Canvas Y: 1520459.5516904914
+     Label X: -22.0
+     Label Y: 22.0
+     Area: 0.0141
+     Downstream: JD06-04
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 88.6
+
+     Transform: SCS
+     Lag: 3
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD06-04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2241787.941
+     Canvas Y: 628975.662
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD06-03
+End:
+
+Reach: RD06-03
+     Description: 1580' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2241790.337
+     Canvas Y: 627621.709
+     From Canvas X: 2241787.941
+     From Canvas Y: 628975.662
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD06-03
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 6.6
+     Channel Loss: None
+End:
+
+Subbasin: D-06-03
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 15:49:51
+     Latitude Degrees:  36.721750110658434
+     Longitude Degrees: -97.06890298421312
+     Canvas X: -94583.75199633745
+     Canvas Y: 1520112.5250404186
+     Label X: -21.0
+     Label Y: 24.0
+     Area: 0.0473
+     Downstream: JD06-03
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 71.9
+
+     Transform: SCS
+     Lag: 6
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD06-03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2241790.337
+     Canvas Y: 627621.709
+     Label X: -55.0
+     Label Y: -7.0
+     Downstream: RD06-02
+End:
+
+Reach: RD06-02
+     Description: 685' of Storm Sewer @ 4fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2241895.103
+     Canvas Y: 626768.615
+     From Canvas X: 2241790.337
+     From Canvas Y: 627621.709
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD06-02
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 2.9
+     Channel Loss: None
+End:
+
+Subbasin: D-06-02
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71953335226834
+     Longitude Degrees: -97.06769570305474
+     Canvas X: -94479.71821358886
+     Canvas Y: 1519862.9881377972
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0376
+     Downstream: JD06-02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 73.6
+
+     Transform: SCS
+     Lag: 7
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD06-02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2241895.103
+     Canvas Y: 626768.615
+     Label X: -58.0
+     Label Y: -22.0
+     Downstream: RD06W
+End:
+
+Reach: RD06W
+     Description: 333' of Open Channel @ 3 fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242463.832
+     Canvas Y: 626773.604
+     From Canvas X: 2241895.103
+     From Canvas Y: 626768.615
+     Label X: -19.0
+     Label Y: -18.0
+     Downstream: JD06N
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 1.9
+     Channel Loss: None
+End:
+
+Junction: JD06N
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242463.832
+     Canvas Y: 626773.604
+     Label X: 16.0
+     Label Y: 8.0
+     Downstream: RD06S
+End:
+
+Reach: RD06S
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242326.318
+     Canvas Y: 625925.343
+     From Canvas X: 2242463.832
+     From Canvas Y: 626773.604
+     Label X: 6.0
+     Label Y: 4.0
+     Downstream: PONDD06IN
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 4
+     Storage Outflow Table Name: RD06S(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-06
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71804001285684
+     Longitude Degrees: -97.06484074730166
+     Canvas X: -94228.97016716821
+     Canvas Y: 1519692.8597912262
+     Label X: -1.0
+     Label Y: 26.0
+     Area: 0.0929
+     Downstream: PONDD06IN
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 68.4
+
+     Transform: SCS
+     Lag: 9
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: PONDD06IN
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242326.318
+     Canvas Y: 625925.343
+     Label X: -72.0
+     Label Y: 15.0
+     Downstream: PONDD06
+End:
+
+Reservoir: PONDD06
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242354.851
+     Canvas Y: 625742.733
+     Label X: 12.0
+     Label Y: 3.0
+     Rating Table Name: PONDD06(Ark Tribs Existing)
+     Downstream: JD06
+
+     Route: Modified Puls
+     Routing Curve: Elevation-Area-Outflow
+     Initial Outflow Equals Inflow: Yes
+     Elevation-Area Table: PONDD06(Ark Tribs Existing)
+     Elevation-Outflow Table: PONDD06(Ark Tribs Existing)
+     Primary Table: Elevation-Outflow
+End:
+
+Junction: JD06
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242463.276
+     Canvas Y: 625537.296
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD05
+End:
+
+Reach: RD05
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242691.539
+     Canvas Y: 624475.873
+     From Canvas X: 2242463.276
+     From Canvas Y: 625537.296
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD05
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 8
+     Storage Outflow Table Name: RD05(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-05
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71330256618488
+     Longitude Degrees: -97.06559207848684
+     Canvas X: -94301.40472674333
+     Canvas Y: 1519162.885759319
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0238
+     Downstream: JD05
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 64.7
+
+     Transform: SCS
+     Lag: 5
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD05
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2242691.539
+     Canvas Y: 624475.873
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD04
+End:
+
+Reach: RD04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243068.172
+     Canvas Y: 623745.432
+     From Canvas X: 2242691.539
+     From Canvas Y: 624475.873
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD04
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 4
+     Storage Outflow Table Name: RD04(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-04
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71323159216038
+     Longitude Degrees: -97.06418445817079
+     Canvas X: -94176.92895751075
+     Canvas Y: 1519153.5390809122
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0868
+     Downstream: JD04
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 71.5
+
+     Transform: SCS
+     Lag: 17
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243068.172
+     Canvas Y: 623745.432
+     Label X: -7.0
+     Label Y: 20.0
+     Downstream: RD03
+End:
+
+Reach: RD03
+     Description: 525' of Box Culvert @ 5fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243530.405
+     Canvas Y: 623614.181
+     From Canvas X: 2243068.172
+     From Canvas Y: 623745.432
+     Label X: -9.0
+     Label Y: 10.0
+     Downstream: JD03
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 1.8
+     Channel Loss: None
+End:
+
+Subbasin: D-03
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.7121334312262
+     Longitude Degrees: -97.06194766886135
+     Canvas X: -93980.36344972956
+     Canvas Y: 1519028.301788476
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0567
+     Downstream: JD03
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 72.1
+
+     Transform: SCS
+     Lag: 9
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243530.405
+     Canvas Y: 623614.181
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD03A
+End:
+
+Junction: JD03A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243661.656
+     Canvas Y: 623517.169
+     Label X: 4.0
+     Label Y: 13.0
+     Downstream: JD03C
+End:
+
+Subbasin: C-13-04
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.73345686427368
+     Longitude Degrees: -97.04669713189202
+     Canvas X: -92604.46336650086
+     Canvas Y: 1521402.1307464514
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0645
+     Downstream: PONDC13-04IN
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 83.9
+
+     Transform: SCS
+     Lag: 19
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: PONDC13-04IN
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2247650.551
+     Canvas Y: 632305.293
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: PONDC13-04
+End:
+
+Reservoir: PONDC13-04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2247370.929
+     Canvas Y: 632322.413
+     Label X: -14.0
+     Label Y: 19.0
+     Rating Table Name: PONDC13-04(Ark Tribs Existing)
+     Downstream: RC13-01E
+
+     Route: Modified Puls
+     Routing Curve: Elevation-Storage-Outflow
+     Initial Outflow Equals Inflow: Yes
+     Storage-Outflow Table: PONDC13-04(Ark Tribs Existing)
+     Elevation-Storage Table: PONDC13-04(Ark Tribs Existing)
+     Primary Table: Storage-Outflow
+End:
+
+Reach: RC13-01E
+     Description: 1077' of Open Channel @ 2.5fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246241.028
+     Canvas Y: 632299.586
+     From Canvas X: 2247370.929
+     From Canvas Y: 632322.413
+     Label X: 6.0
+     Label Y: 11.0
+     Downstream: JC13-01
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 7.2
+     Channel Loss: None
+End:
+
+Subbasin: C-13-03
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.73679789794425
+     Longitude Degrees: -97.04787054522106
+     Canvas X: -92704.14737626803
+     Canvas Y: 1521777.5634501171
+     Label X: -10.0
+     Label Y: 24.0
+     Area: 0.0150
+     Downstream: PONDC13-03IN
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 88.1
+
+     Transform: SCS
+     Lag: 7
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: PONDC13-03IN
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2247376.636
+     Canvas Y: 633537.913
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: PONDC13-03
+End:
+
+Reservoir: PONDC13-03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2247233.971
+     Canvas Y: 633361.009
+     Label X: 16.0
+     Label Y: 0.0
+     Rating Table Name: PONDC13-03(Ark Tribs Existing)
+     Downstream: JC13-02
+
+     Route: Modified Puls
+     Routing Curve: Elevation-Area-Outflow
+     Initial Outflow Equals Inflow: Yes
+     Elevation-Area Table: PONDC13-03(Ark Tribs Existing)
+     Elevation-Outflow Table: PONDC13-03(Ark Tribs Existing)
+     Primary Table: Elevation-Outflow
+End:
+
+Subbasin: C-13-02
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.73708212003969
+     Longitude Degrees: -97.04882543904421
+     Canvas X: -92788.27109642638
+     Canvas Y: 1521810.3361852819
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0134
+     Downstream: JC13-02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 84.7
+
+     Transform: SCS
+     Lag: 8
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC13-02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2247034.241
+     Canvas Y: 633224.051
+     Label X: -63.0
+     Label Y: 1.0
+     Downstream: RC13-01N
+End:
+
+Reach: RC13-01N
+     Description: 1324' of Open Channel @ 3fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246241.028
+     Canvas Y: 632299.586
+     From Canvas X: 2247034.241
+     From Canvas Y: 633224.051
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JC13-01
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 7.4
+     Channel Loss: None
+End:
+
+Subbasin: C-13-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.73324472393316
+     Longitude Degrees: -97.04980298264864
+     Canvas X: -92879.49881718753
+     Canvas Y: 1521381.39615307
+     Label X: 18.0
+     Label Y: 2.0
+     Area: 0.0477
+     Downstream: JC13-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 84.2
+
+     Transform: SCS
+     Lag: 11
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC13-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246241.028
+     Canvas Y: 632299.586
+     Label X: -19.0
+     Label Y: 23.0
+     Downstream: JC13
+End:
+
+Subbasin: C-15
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.738340933840846
+     Longitude Degrees: -97.05141445921912
+     Canvas X: -93015.74884191179
+     Canvas Y: 1521953.8894485887
+     Label X: -13.0
+     Label Y: 19.0
+     Area: 0.0567
+     Downstream: PONDC15IN
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 82.4
+
+     Transform: SCS
+     Lag: 10
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: PONDC15IN
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246223.908
+     Canvas Y: 633754.763
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: PONDC15
+End:
+
+Reservoir: PONDC15
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246212.495
+     Canvas Y: 633589.272
+     Label X: 16.0
+     Label Y: 0.0
+     Rating Table Name: PONDC15(Ark Tribs Existing)
+     Downstream: RC14
+
+     Route: Modified Puls
+     Routing Curve: Elevation-Area-Outflow
+     Initial Outflow Equals Inflow: Yes
+     Elevation-Area Table: PONDC15(Ark Tribs Existing)
+     Elevation-Outflow Table: PONDC15(Ark Tribs Existing)
+     Primary Table: Elevation-Outflow
+End:
+
+Reach: RC14
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246081.243
+     Canvas Y: 633263.997
+     From Canvas X: 2246212.495
+     From Canvas Y: 633589.272
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JC14
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 2
+     Storage Outflow Table Name: RC14(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: C-14
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.73621787211413
+     Longitude Degrees: -97.05222103383471
+     Canvas X: -93089.73493891206
+     Canvas Y: 1521716.8370894385
+     Label X: -26.0
+     Label Y: 21.0
+     Area: 0.0208
+     Downstream: JC14
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 87.2
+
+     Transform: SCS
+     Lag: 8
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC14
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246081.243
+     Canvas Y: 633263.997
+     Label X: 15.0
+     Label Y: 0.0
+     Downstream: RC13
+End:
+
+Reach: RC13
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245958.972
+     Canvas Y: 632458.691
+     From Canvas X: 2246081.243
+     From Canvas Y: 633263.997
+     Label X: 8.0
+     Label Y: 0.0
+     Downstream: JC13N
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 14
+     Storage Outflow Table Name: RC13(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: C-13
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.734442291436544
+     Longitude Degrees: -97.05367608975521
+     Canvas X: -93220.66360436351
+     Canvas Y: 1521519.349089401
+     Label X: 0.0
+     Label Y: 19.0
+     Area: 0.0364
+     Downstream: JC13N
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 84.7
+
+     Transform: SCS
+     Lag: 6
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC13N
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245958.972
+     Canvas Y: 632458.691
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JC13
+End:
+
+Junction: JC13
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245966.074
+     Canvas Y: 632341.509
+     Label X: -52.0
+     Label Y: -2.0
+     Downstream: JC13A
+End:
+
+Subbasin: C-12-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.731756715994706
+     Longitude Degrees: -97.05058255334723
+     Canvas X: -92950.31002043257
+     Canvas Y: 1521215.4602791497
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0071
+     Downstream: JC12-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 88.3
+
+     Transform: SCS
+     Lag: 5
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC12-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246395.105
+     Canvas Y: 631877.3
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RC12E
+End:
+
+Reach: RC12E
+     Description: 350' of Storm Sewer @ 5fps
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245978.525
+     Canvas Y: 632185.455
+     From Canvas X: 2246395.105
+     From Canvas Y: 631877.3
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JC13A
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 1.2
+     Channel Loss: None
+End:
+
+Junction: JC13A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245978.525
+     Canvas Y: 632185.455
+     Label X: -47.0
+     Label Y: -6.0
+     Downstream: RC12
+End:
+
+Reach: RC12
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245932.873
+     Canvas Y: 631854.474
+     From Canvas X: 2245978.525
+     From Canvas Y: 632185.455
+     Label X: -37.0
+     Label Y: -2.0
+     Downstream: JC12
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 2
+     Storage Outflow Table Name: RC12(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: C-12
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.73253466274695
+     Longitude Degrees: -97.0518320710001
+     Canvas X: -93059.89197062224
+     Canvas Y: 1521303.8346288952
+     Label X: 20.0
+     Label Y: -1.0
+     Area: 0.0165
+     Downstream: JC12
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 85.9
+
+     Transform: SCS
+     Lag: 6
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC12
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245932.873
+     Canvas Y: 631854.474
+     Label X: -40.0
+     Label Y: -13.0
+     Downstream: RC11
+End:
+
+Reach: RC11
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245830.154
+     Canvas Y: 631415.067
+     From Canvas X: 2245932.873
+     From Canvas Y: 631854.474
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JC11
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 2
+     Storage Outflow Table Name: RC11(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: C-11
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.730288511840534
+     Longitude Degrees: -97.051485729659
+     Canvas X: -93032.03529939304
+     Canvas Y: 1521051.8647975025
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0453
+     Downstream: JC11
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 86.5
+
+     Transform: SCS
+     Lag: 6
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC11
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245830.154
+     Canvas Y: 631415.067
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RC10
+End:
+
+Reach: RC10
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245607.598
+     Canvas Y: 630918.595
+     From Canvas X: 2245830.154
+     From Canvas Y: 631415.067
+     Label X: -30.0
+     Label Y: 11.0
+     Downstream: JC10
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RC10(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: C-10
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.728409187284576
+     Longitude Degrees: -97.05237923593843
+     Canvas X: -93113.41812082483
+     Canvas Y: 1520842.2040089231
+     Label X: 19.0
+     Label Y: -3.0
+     Area: 0.0342
+     Downstream: JC10
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 86.1
+
+     Transform: SCS
+     Lag: 11
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC10
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245607.598
+     Canvas Y: 630918.595
+     Label X: -52.0
+     Label Y: 16.0
+     Downstream: RC09
+End:
+
+Reach: RC09
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245142.249
+     Canvas Y: 630097.296
+     From Canvas X: 2245607.598
+     From Canvas Y: 630918.595
+     Label X: -29.0
+     Label Y: 35.0
+     Downstream: JC09
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 5
+     Storage Outflow Table Name: RC09(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: C-09
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.72888477298111
+     Longitude Degrees: -97.05516537119931
+     Canvas X: -93359.3307416876
+     Canvas Y: 1520898.2161637873
+     Label X: 0.0
+     Label Y: 20.0
+     Area: 0.0767
+     Downstream: JC09
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 85.6
+
+     Transform: SCS
+     Lag: 12
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC09
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245142.249
+     Canvas Y: 630097.296
+     Label X: 16.0
+     Label Y: -11.0
+     Downstream: JC09A
+End:
+
+Subbasin: C-09-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.729264312999916
+     Longitude Degrees: -97.05751065978967
+     Canvas X: -93566.35633600203
+     Canvas Y: 1520943.0414578004
+     Label X: -12.0
+     Label Y: 23.0
+     Area: 0.0312
+     Downstream: JC09-01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 82.2
+
+     Transform: SCS
+     Lag: 12
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC09-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244968.462
+     Canvas Y: 630279.459
+     Label X: -10.0
+     Label Y: 19.0
+     Downstream: JC09A
+End:
+
+Junction: JC09A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245054.06
+     Canvas Y: 629994.13
+     Label X: 15.0
+     Label Y: -11.0
+     Downstream: RC08
+End:
+
+Reach: RC08
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244801.206
+     Canvas Y: 629214.247
+     From Canvas X: 2245054.06
+     From Canvas Y: 629994.13
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: PONDC08IN
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 2
+     Storage Outflow Table Name: RC08(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: C-08
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.72557207236075
+     Longitude Degrees: -97.05665851524144
+     Canvas X: -93495.56278471976
+     Canvas Y: 1520528.5712642062
+     Label X: -22.0
+     Label Y: 24.0
+     Area: 0.0422
+     Downstream: PONDC08IN
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 81.7
+
+     Transform: SCS
+     Lag: 8
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: PONDC08IN
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244801.206
+     Canvas Y: 629214.247
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: PONDC08
+End:
+
+Reservoir: PONDC08
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244740.199
+     Canvas Y: 629052.546
+     Label X: 16.0
+     Label Y: 0.0
+     Rating Table Name: PONDC08(Ark Tribs Existing)
+     Downstream: JC07
+
+     Route: Modified Puls
+     Routing Curve: Elevation-Area-Outflow
+     Initial Outflow Equals Inflow: Yes
+     Elevation-Area Table: PONDC08(Ark Tribs Existing)
+     Elevation-Outflow Table: PONDC08(Ark Tribs Existing)
+     Primary Table: Elevation-Outflow
+End:
+
+Subbasin: C-07
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.72471435064301
+     Longitude Degrees: -97.0581163119967
+     Canvas X: -93625.61657000762
+     Canvas Y: 1520433.9183872424
+     Label X: -4.0
+     Label Y: 22.0
+     Area: 0.0182
+     Downstream: JC07
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 84.6
+
+     Transform: SCS
+     Lag: 6
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: C-07-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:06
+     Latitude Degrees:  36.724338763808866
+     Longitude Degrees: -97.05804176000213
+     Canvas X: -93619.48866440692
+     Canvas Y: 1520391.7690520522
+     Label X: -21.0
+     Label Y: 22.0
+     Area: 0.0012
+     Downstream: JC07
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 82.5
+
+     Transform: SCS
+     Lag: 4
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC07
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244671.72
+     Canvas Y: 628875.642
+     Label X: 15.0
+     Label Y: -11.0
+     Downstream: RC06
+End:
+
+Reach: RC06
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244186.661
+     Canvas Y: 627603.076
+     From Canvas X: 2244671.72
+     From Canvas Y: 628875.642
+     Label X: -31.0
+     Label Y: 21.0
+     Downstream: JC06
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 7
+     Storage Outflow Table Name: RC06(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: C-06
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.72243359807677
+     Longitude Degrees: -97.05709911160145
+     Canvas X: -93538.45719595395
+     Canvas Y: 1520177.4108663113
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0677
+     Downstream: JC06
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 85.7
+
+     Transform: SCS
+     Lag: 8
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC06
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244186.661
+     Canvas Y: 627603.076
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RC05N
+End:
+
+Reach: RC05N
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243998.344
+     Canvas Y: 626918.287
+     From Canvas X: 2244186.661
+     From Canvas Y: 627603.076
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JC05N
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RC05N(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: C-05-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71908514701608
+     Longitude Degrees: -97.06087447034434
+     Canvas X: -93876.69738734393
+     Canvas Y: 1519806.0172458205
+     Label X: -22.0
+     Label Y: 23.0
+     Area: 0.0105
+     Downstream: PONDC0501IN
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 67.5
+
+     Transform: SCS
+     Lag: 3
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: PONDC0501IN
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243781.494
+     Canvas Y: 627112.311
+     Label X: -89.0
+     Label Y: -8.0
+     Downstream: PONDC05-01
+End:
+
+Reservoir: PONDC05-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243810.027
+     Canvas Y: 626918.287
+     Label X: -50.0
+     Label Y: -25.0
+     Rating Table Name: PONDC05-01(Ark Tribs Existing)
+     Downstream: JC05N
+
+     Route: Modified Puls
+     Routing Curve: Elevation-Area-Outflow
+     Initial Outflow Equals Inflow: Yes
+     Elevation-Area Table: PONDC05-01(Ark Tribs Existing)
+     Elevation-Outflow Table: PONDC05-01(Ark Tribs Existing)
+     Primary Table: Elevation-Outflow
+End:
+
+Junction: JC05N
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243998.344
+     Canvas Y: 626918.287
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RC05S
+End:
+
+Reach: RC05S
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244245.524
+     Canvas Y: 626635.01
+     From Canvas X: 2243998.344
+     From Canvas Y: 626918.287
+     Label X: -36.0
+     Label Y: -18.0
+     Downstream: JC05
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 2
+     Storage Outflow Table Name: RC05S(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: C-05
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.72018936804183
+     Longitude Degrees: -97.05906597239124
+     Canvas X: -93715.29156062246
+     Canvas Y: 1519927.934624926
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0541
+     Downstream: JC05
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 79.0
+
+     Transform: SCS
+     Lag: 11
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC05
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244245.524
+     Canvas Y: 626635.01
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RC04
+End:
+
+Reach: RC04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244119.231
+     Canvas Y: 624278.985
+     From Canvas X: 2244245.524
+     From Canvas Y: 626635.01
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JC04
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 8
+     Storage Outflow Table Name: RC04(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: C-04
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.715699026546105
+     Longitude Degrees: -97.0588224130373
+     Canvas X: -93699.34505507669
+     Canvas Y: 1519424.6565811364
+     Label X: -3.0
+     Label Y: 19.0
+     Area: 0.0642
+     Downstream: JC04
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 68.6
+
+     Transform: SCS
+     Lag: 11
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244119.231
+     Canvas Y: 624278.985
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JC04A
+End:
+
+Subbasin: B-08
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.727045609773135
+     Longitude Degrees: -97.04755557308268
+     Canvas X: -92688.32665891552
+     Canvas Y: 1520684.730629812
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0660
+     Downstream: JB08
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 77.0
+
+     Transform: SCS
+     Lag: 14
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JB08
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2247159.589
+     Canvas Y: 629670.331
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RB07
+End:
+
+Reach: RB07
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246338.54
+     Canvas Y: 628917.405
+     From Canvas X: 2247159.589
+     From Canvas Y: 629670.331
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JB07
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 14
+     Storage Outflow Table Name: RB07(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: B-07
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.72542690874263
+     Longitude Degrees: -97.05056902566447
+     Canvas X: -92956.9526037202
+     Canvas Y: 1520506.3353049806
+     Label X: -21.0
+     Label Y: 17.0
+     Area: 0.0582
+     Downstream: JB07
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 83.3
+
+     Transform: SCS
+     Lag: 8
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JB07
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246338.54
+     Canvas Y: 628917.405
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RB06
+End:
+
+Reach: RB06
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246302.687
+     Canvas Y: 628397.527
+     From Canvas X: 2246338.54
+     From Canvas Y: 628917.405
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JB06
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RB06(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: B-06
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.723149797254706
+     Longitude Degrees: -97.0497408655884
+     Canvas X: -92886.49586304052
+     Canvas Y: 1520250.427227871
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0434
+     Downstream: JB06
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 80.0
+
+     Transform: SCS
+     Lag: 9
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JB06
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246302.687
+     Canvas Y: 628397.527
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RB05
+End:
+
+Reach: RB05
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246173.614
+     Canvas Y: 627590.82
+     From Canvas X: 2246302.687
+     From Canvas Y: 628397.527
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JB05
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RB05(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: B-05
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.72149417198699
+     Longitude Degrees: -97.05223384788471
+     Canvas X: -93109.13250596054
+     Canvas Y: 1520067.3920716848
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0355
+     Downstream: JB05
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 85.1
+
+     Transform: SCS
+     Lag: 5
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JB05
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246173.614
+     Canvas Y: 627590.82
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RB04
+End:
+
+Reach: RB04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246001.516
+     Canvas Y: 626974.138
+     From Canvas X: 2246173.614
+     From Canvas Y: 627590.82
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JB04
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 2
+     Storage Outflow Table Name: RB04(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: B-04
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.719161841126976
+     Longitude Degrees: -97.05203661740903
+     Canvas X: -93094.57345417247
+     Canvas Y: 1519805.9151034418
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0219
+     Downstream: JB04
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 82.3
+
+     Transform: SCS
+     Lag: 4
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JB04
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2246001.516
+     Canvas Y: 626974.138
+     Label X: 12.0
+     Label Y: -17.0
+     Downstream: RB03
+End:
+
+Reach: RB03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245470.882
+     Canvas Y: 626203.285
+     From Canvas X: 2246001.516
+     From Canvas Y: 626974.138
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JB03
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 4
+     Storage Outflow Table Name: RB03(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: B-03
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71810390942609
+     Longitude Degrees: -97.05392014393304
+     Canvas X: -93262.55408023714
+     Canvas Y: 1519689.2452380748
+     Label X: 17.0
+     Label Y: 0.0
+     Area: 0.0524
+     Downstream: JB03
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 81.5
+
+     Transform: SCS
+     Lag: 4
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JB03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245470.882
+     Canvas Y: 626203.285
+     Label X: -27.0
+     Label Y: 11.0
+     Downstream: RB02
+End:
+
+Reach: RB02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245194.809
+     Canvas Y: 625217.31
+     From Canvas X: 2245470.882
+     From Canvas Y: 626203.285
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JB02
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 6
+     Storage Outflow Table Name: RB02(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: B-02
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71672668117128
+     Longitude Degrees: -97.055793774643
+     Canvas X: -93430.0610771282
+     Canvas Y: 1519536.7993345032
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0417
+     Downstream: JB02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 79.5
+
+     Transform: SCS
+     Lag: 8
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JB02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2245194.809
+     Canvas Y: 625217.31
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RB01
+End:
+
+Reach: RB01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244183.737
+     Canvas Y: 624216.993
+     From Canvas X: 2245194.809
+     From Canvas Y: 625217.31
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JB01
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 7
+     Storage Outflow Table Name: RB01(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: B-01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244952.676
+     Canvas Y: 624534.304
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0466
+     Downstream: JB01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 66.8
+
+     Transform: SCS
+     Lag: 10
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JB01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244183.737
+     Canvas Y: 624216.993
+     Label X: 17.0
+     Label Y: -9.0
+     Downstream: JC04A
+End:
+
+Junction: JC04A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244115.615
+     Canvas Y: 624188.31
+     Label X: 11.0
+     Label Y: -19.0
+     Downstream: RC03
+End:
+
+Reach: RC03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243979.371
+     Canvas Y: 623811.847
+     From Canvas X: 2244115.615
+     From Canvas Y: 624188.31
+     Label X: -44.0
+     Label Y: 1.0
+     Downstream: JC03
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RC03(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: C-03
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.71194456712452
+     Longitude Degrees: -97.05979625460314
+     Canvas X: -93790.21128670464
+     Canvas Y: 1519005.0186056623
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0233
+     Downstream: JC03
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 72.9
+
+     Transform: SCS
+     Lag: 7
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC03
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243979.371
+     Canvas Y: 623811.847
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RC02
+End:
+
+Reach: RC02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243943.518
+     Canvas Y: 623593.14
+     From Canvas X: 2243979.371
+     From Canvas Y: 623811.847
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JC02
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RC02(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: C-02
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.709796752770266
+     Longitude Degrees: -97.05869670092797
+     Canvas X: -93695.58717748291
+     Canvas Y: 1518763.3223841402
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 0.0124
+     Downstream: JC02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 72.7
+
+     Transform: SCS
+     Lag: 6
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JC02
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243943.518
+     Canvas Y: 623593.14
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: JD03C
+End:
+
+Junction: JD03C
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2243772.318
+     Canvas Y: 623467.291
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD02
+End:
+
+Reach: RD02
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 16:12:29
+     Canvas X: 2244134.9907277995
+     Canvas Y: 623036.9529932273
+     From Canvas X: 2243772.318
+     From Canvas Y: 623467.291
+     Label X: -40.0
+     Label Y: -2.0
+     Downstream: JD02
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 3
+     Storage Outflow Table Name: RD02(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-02
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 16:12:43
+     Latitude Degrees:  36.70795361246788
+     Longitude Degrees: -97.06164183546979
+     Canvas X: 2243967.7518259636
+     Canvas Y: 623172.4191635614
+     Label X: -36.0
+     Label Y: -7.0
+     Area: 0.0177
+     Downstream: JD02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 68.9
+
+     Transform: SCS
+     Lag: 4
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: C-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.7086938331972
+     Longitude Degrees: -97.05986286397085
+     Canvas X: -93800.16738207942
+     Canvas Y: 1518640.9169678397
+     Label X: -1.0
+     Label Y: 13.0
+     Area: 0.0062
+     Downstream: JD02
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 64.2
+
+     Transform: SCS
+     Lag: 2
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD02
+     Last Modified Date: 8 August 2025
+     Last Modified Time: 16:12:29
+     Canvas X: 2244134.9907277995
+     Canvas Y: 623036.9529932273
+     Label X: -33.0
+     Label Y: -22.0
+     Downstream: JD02A
+End:
+
+Junction: JD02A
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244172.981
+     Canvas Y: 622983.628
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: RD01
+End:
+
+Reach: RD01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244298.469
+     Canvas Y: 622797.189
+     From Canvas X: 2244172.981
+     From Canvas Y: 622983.628
+     Label X: 4.0
+     Label Y: 5.0
+     Downstream: JD01
+
+     Route: Modified Puls
+     Initial Variable: Combined Inflow
+     Number of Reaches: 1
+     Storage Outflow Table Name: RD01(Ark Tribs Existing)
+     Channel Loss: None
+End:
+
+Subbasin: D-01
+     Last Modified Date: 29 April 2022
+     Last Modified Time: 16:09:07
+     Latitude Degrees:  36.7082003264405
+     Longitude Degrees: -97.05902023797269
+     Canvas X: -93726.21233361952
+     Canvas Y: 1518584.7999805694
+     Label X: -9.0
+     Label Y: 14.0
+     Area: 0.0081
+     Downstream: JD01
+
+     Discretization: None
+     File: Ark_Tribs_Existing.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 64.4
+
+     Transform: SCS
+     Lag: 5
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: JD01
+     Last Modified Date: 14 February 2022
+     Last Modified Time: 22:01:01
+     Canvas X: 2244298.469
+     Canvas Y: 622797.189
+     Label X: 16.0
+     Label Y: 0.0
+End:
+
+Basin Layer Properties:
+     Element Layer:
+          Name: Icons
+          Layer shown: Yes
+     End Layer:
+     2D Connection Layer:
+          Layer shown: No
+     End Layer:
+     Map Layer:
+          Filename: maps\subbasins.shp
+          Layer:0
+          Display name: subbasins.shp
+          Minimum Scale: Undefined
+          Maximum Scale: Undefined
+          Layer shown: Yes
+          Properties Filename: maps\subbasins5104172192025.gdr
+     End Layer:
+     Element Layer:
+          Name: Subbasins
+          Layer shown: No
+     End Layer:
+     Discretization Layer:
+          Layer shown: No
+     End Layer:
+End:
+
+Basin Spatial Properties:
+     Coordinate System: PROJCS["NAD83 / Oklahoma North (ftUS)",GEOGCS["NAD83",DATUM["North_American_Datum_1983",SPHEROID["GRS 1980",6378137,298.257222101,AUTHORITY["EPSG","7019"]],AUTHORITY["EPSG","6269"]],PRIMEM["Greenwich",0],UNIT["Degree",0.0174532925199433]],PROJECTION["Lambert_Conformal_Conic_2SP"],PARAMETER["latitude_of_origin",35],PARAMETER["central_meridian",-98],PARAMETER["standard_parallel_1",35.5666666666667],PARAMETER["standard_parallel_2",36.7666666666667],PARAMETER["false_easting",1968500],PARAMETER["false_northing",0],UNIT["US survey foot",0.304800609601219,AUTHORITY["EPSG","9003"]],AXIS["Easting",EAST],AXIS["Northing",NORTH]]
+End:
+
+Basin Schematic Properties:
+     Last View N: 1523237.2498669212
+     Last View S: 1515483.9511202236
+     Last View W: -97730.53602541029
+     Last View E: -88244.45899552817
+     Maximum View N: 1522283.8322016362
+     Maximum View S: 621853.684
+     Maximum View W: -96256.43661458789
+     Maximum View E: 2247650.551
+     Extent Method: Elements
+     Buffer: 0
+     Draw Icons: Yes
+     Draw Icon Labels: Name
+     Draw Map Objects: No
+     Draw Gridlines: No
+     Draw Flow Direction: No
+     Draw HillShade Layer: Yes
+     Draw Elevation Layer: Yes
+     Elevation Layer Color Palette: Gray Scale
+     Ignore Elevation Color Ramp Scale: No
+     Use Interpolated Color Ramp for Elevation Layer: Yes
+     Color Ramp Opacity Level for Elevation Layer: 33.0
+     Fix Element Locations: No
+     Fix Hydrologic Order: No
+End:
